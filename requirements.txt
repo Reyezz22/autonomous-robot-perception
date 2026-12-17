@@ -1,0 +1,5 @@
+opencv-python
+numpy
+adafruit-circuitpython-vl53l0x
+adafruit-extended-bus
+# picamera2 and libcamera ship with Raspberry Pi OS (sudo apt install python3-picamera2)
