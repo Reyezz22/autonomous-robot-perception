@@ -1,6 +1,6 @@
 # Autonomous Mobile Robot: Perception
 
-Perception code for an autonomous mobile robot, built for my Computer Engineering senior design project at Texas State University. The robot drives a small course and has to obey **stop signs** and **traffic lights** and stop for **obstacles** in its path.
+Perception code for an autonomous mobile robot, built for my Electrical/Computer Engineering senior design project at Texas State University. The robot drives a small course and has to obey **stop signs** and **traffic lights** and stop for **obstacles** in its path.
 
 This repo is the perception layer: camera-based stop sign and traffic light detection, plus time-of-flight obstacle sensing. Each part returns a simple dict that the navigation code reads every loop to decide whether to drive, slow down or stop.
 
